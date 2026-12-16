@@ -1,0 +1,8 @@
+agent/sources/
+web/public/
+**/dist/
+node_modules/
+.local/
+test-results/
+playwright-report/
+package-lock.json

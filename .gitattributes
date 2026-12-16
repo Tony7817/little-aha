@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# The Agent verifies the original Git blob IDs of these vendored files.
+agent/sources/** -text

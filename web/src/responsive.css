@@ -1,0 +1,873 @@
+@media (max-height: 800px) {
+  .top {
+    min-height: 72px;
+    padding-block: 16px;
+  }
+  .welcome {
+    padding-block: 12px 8vh;
+  }
+  .hero-illustration {
+    width: clamp(160px, 31vh, 250px);
+    margin-bottom: 15px;
+  }
+  .welcome h1 {
+    font-size: 39px;
+  }
+  .welcome-lead {
+    margin-top: 10px;
+  }
+  .compose {
+    margin-top: 24px;
+  }
+  .suggestions {
+    margin-top: 20px;
+  }
+  .learn {
+    padding-bottom: 94px;
+  }
+  .bottom-nav {
+    bottom: 18px;
+  }
+}
+@media (max-width: 900px) {
+  .skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stats button {
+    min-width: 100px;
+  }
+  .my-grid {
+    grid-template-columns: minmax(0, 1.55fr) minmax(228px, 1fr);
+    gap: 20px;
+  }
+}
+@media (max-width: 700px) {
+  .content-page {
+    padding: 24px 20px 119px;
+  }
+  .market-tools {
+    flex-direction: column-reverse;
+    border-bottom: 0;
+    gap: 12px;
+  }
+  .market-tabs {
+    gap: 28px;
+    border-bottom: 1px solid var(--line);
+  }
+  .market-tabs button {
+    min-height: 45px;
+    padding-bottom: 6px;
+    font-size: 15px;
+  }
+  .search {
+    margin-bottom: 0;
+    width: 100%;
+  }
+  .filters {
+    gap: 7px;
+    margin: 16px 0 18px;
+  }
+  .filters button,
+  .filters select {
+    min-height: 33px;
+    padding: 5px 13px;
+    font-size: 13px;
+  }
+  .rank-head > div {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .rank-head h3 {
+    gap: 7px;
+  }
+  .rank-head select {
+    font-size: 14px;
+    padding-right: 30px;
+    max-width: 135px;
+  }
+  .ranking {
+    padding: 18px;
+  }
+  .rank-row {
+    gap: 9px;
+    padding: 15px 0;
+  }
+  .rank-row .rank {
+    width: 21px;
+    font-size: 14px;
+  }
+  .rank-score {
+    font-size: 17px;
+  }
+  .rank-name strong {
+    font-size: 15px;
+  }
+  .rank-name span {
+    font-size: 12px;
+  }
+  .rank-row .badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+  .rank-row .badge svg {
+    width: 20px;
+  }
+  .page-heading {
+    margin-bottom: 20px;
+  }
+  .page-heading h1 {
+    font-size: 31px;
+  }
+  .profile {
+    padding: 23px;
+    margin-bottom: 28px;
+  }
+  .profile-main {
+    gap: 11px;
+  }
+  .profile-main img {
+    width: 54px;
+    padding: 7px;
+  }
+  .profile-main h2 {
+    font-size: 19px;
+  }
+  .stats button {
+    min-width: 82px;
+  }
+  .stats b {
+    font-size: 21px;
+  }
+  .my-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .subhead h2,
+  .account-menu h2 {
+    font-size: 18px;
+  }
+  .subhead,
+  .account-menu h2 {
+    margin-bottom: 12px;
+  }
+  .skill-grid {
+    gap: 13px;
+  }
+  .skill-tile {
+    padding: 16px;
+    border-radius: 19px;
+  }
+  .skill-tile h3 {
+    font-size: 17px;
+    margin-top: 15px;
+  }
+  .skill-tile p {
+    font-size: 13px;
+    margin: 6px 0 14px;
+  }
+  .skill-tile .badge {
+    width: 39px;
+    height: 39px;
+  }
+  .skill-tile .badge svg {
+    width: 21px;
+  }
+  .tile-top {
+    gap: 6px;
+  }
+  .tile-bottom,
+  .tile-bottom .muted {
+    font-size: 12px;
+  }
+  .suggestions {
+    max-width: 100%;
+  }
+  .picks {
+    justify-content: center;
+    row-gap: 12px;
+  }
+  .picks .chip {
+    flex: none;
+  }
+  .level-picks .chip {
+    white-space: normal;
+    line-height: 1.5;
+  }
+}
+@media (max-width: 600px) {
+  body::before {
+    opacity: 0.36;
+  }
+  .top {
+    min-height: 68px;
+    padding: 16px 20px;
+  }
+  .brand {
+    font-size: 18px;
+    gap: 7px;
+    letter-spacing: -0.03em;
+  }
+  .brand img {
+    width: 34px;
+    height: 34px;
+  }
+  .today {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .today b {
+    font-size: 14px;
+  }
+  .today svg {
+    width: 15px;
+  }
+  .steps {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .steps i {
+    width: 20px;
+    height: 4px;
+  }
+  .welcome {
+    padding: 16px 20px max(7.5dvh, 34px);
+  }
+  .welcome-inner {
+    max-width: 436px;
+  }
+  .hero-illustration {
+    width: clamp(155px, min(28dvh, 59vw), 239px);
+    margin-bottom: 20px;
+  }
+  .welcome h1 {
+    font-size: clamp(28px, 8.1vw, 35px);
+    letter-spacing: -0.045em;
+    line-height: 1.4;
+  }
+  .welcome-lead {
+    font-size: 14px;
+    letter-spacing: 0;
+    margin-top: 12px;
+    text-wrap: balance;
+  }
+  .compose {
+    padding: 16px 13px 13px 17px;
+    margin-top: 25px;
+    border-radius: 20px;
+    gap: 3px;
+  }
+  .compose textarea {
+    height: 67px;
+    font-size: 16px;
+  }
+  .enter-tip {
+    display: none;
+  }
+  .next-btn {
+    margin-left: auto;
+    min-width: 95px;
+    min-height: 41px;
+    height: 41px;
+    font-size: 14px;
+    gap: 8px;
+    padding: 0 15px;
+  }
+  .suggestions {
+    margin-top: 22px;
+  }
+  .suggest-head {
+    font-size: 13px;
+    margin: 0 0 11px;
+  }
+  .suggest-head button {
+    font-size: 12px;
+  }
+  .picks {
+    gap: 9px;
+    justify-content: flex-start;
+  }
+  .chip {
+    padding: 7px 13px;
+    min-height: 39px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .picks .chip .badge svg {
+    width: 16px;
+  }
+  .level-picks {
+    margin-top: 20px;
+    gap: 9px;
+  }
+  .level-picks .text-muted {
+    min-height: 33px;
+  }
+  .bottom-nav {
+    bottom: 0;
+    width: 100%;
+    padding: 8px 18px max(calc(env(safe-area-inset-bottom) + 5px), 10px);
+    border: 0;
+    border-top: 1px solid #e9e9e4;
+    border-radius: 0;
+    gap: 0;
+    box-shadow: none;
+    justify-content: space-between;
+    background: #fffffff5;
+    backdrop-filter: blur(14px);
+  }
+  .bottom-nav button {
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    min-height: 50px;
+    min-width: 0;
+    padding: 0 6px;
+  }
+  .bottom-nav button[aria-current] {
+    background: none;
+    color: var(--blue);
+  }
+  .bottom-nav svg {
+    width: 23px;
+    height: 23px;
+  }
+  .learn {
+    padding: 8px 16px calc(84px + env(safe-area-inset-bottom));
+  }
+  .lesson-card {
+    padding: 20px 18px 0;
+    border-radius: 27px;
+    min-height: clamp(418px, 62dvh, 565px);
+    max-width: 460px;
+  }
+  .card-top {
+    font-size: 13px;
+  }
+  .topic-label {
+    font-size: 14px;
+  }
+  .topic-label .badge {
+    height: 29px;
+    width: 29px;
+  }
+  .lesson-content {
+    margin: 12px 0 19px;
+  }
+  .lesson-content .sketch {
+    height: clamp(75px, 12.5dvh, 110px);
+    margin-bottom: 17px;
+  }
+  .lesson-content h2 {
+    font-size: 19px;
+  }
+  .lesson-main {
+    font-size: clamp(28px, 8.1vw, 36px);
+    letter-spacing: -0.028em;
+    margin-top: 15px;
+    line-height: 1.35;
+  }
+  .lesson-main.regular {
+    font-size: 27px;
+  }
+  .lesson-main.medium {
+    font-size: 24px;
+  }
+  .lesson-main.small {
+    font-size: 20px;
+  }
+  .lesson-main.code {
+    font-size: 20px;
+  }
+  .lesson-content p {
+    font-size: 17px;
+    max-width: 100%;
+    line-height: 1.6;
+  }
+  .deepen {
+    margin: 4px 0 22px;
+  }
+  .deep-btn {
+    min-height: 46px;
+    min-width: 153px;
+    font-size: 15px;
+    border-radius: 14px;
+  }
+  .feedback {
+    gap: 0;
+    padding: 11px 0;
+  }
+  .reaction {
+    min-height: 41px;
+    padding: 0 5px;
+    flex: 1;
+    font-size: 13px;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .reaction svg {
+    width: 16px;
+  }
+  .wheel-hint {
+    display: none;
+  }
+  .swipe-hint {
+    display: inline;
+  }
+  .advance {
+    font-size: 13px;
+    margin-top: 17px;
+  }
+  .modal,
+  .modal.wide,
+  .chat {
+    width: 100%;
+    margin: auto auto 0;
+    max-height: 93dvh;
+    border-radius: 24px 24px 0 0;
+    border-bottom: 0;
+  }
+  .modal-frame {
+    max-height: calc(93dvh - 2px);
+  }
+  .modal-head,
+  .modal-body,
+  .modal-foot {
+    padding-inline: 20px;
+  }
+  .modal-head {
+    padding-top: 18px;
+    padding-bottom: 16px;
+  }
+  .modal-head h2 {
+    font-size: 19px;
+  }
+  .modal-body {
+    padding-bottom: 22px;
+  }
+  .modal-body:last-child {
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+  .modal-foot {
+    padding-block: 13px calc(16px + env(safe-area-inset-bottom));
+  }
+  .chat .modal-frame {
+    height: 91dvh;
+    max-height: 91dvh;
+  }
+  .modal-body input,
+  .modal-body textarea,
+  .modal-body select,
+  .modal-foot input,
+  .modal-foot textarea,
+  .modal-foot select {
+    font-size: 16px;
+  }
+  .chat .modal-body {
+    padding-inline: 16px;
+  }
+  .chat .modal-foot {
+    padding-inline: 14px;
+  }
+  .chat-suggest .chip {
+    padding: 5px 10px;
+  }
+  .toast {
+    font-size: 13px;
+    top: 15px;
+    padding: 11px 15px;
+    border-radius: 13px;
+  }
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+  .skill-tile {
+    display: grid;
+    grid-template-columns: 49px minmax(0, 1fr);
+    column-gap: 13px;
+    padding: 17px;
+  }
+  .skill-tile .badge {
+    height: 45px;
+    width: 45px;
+  }
+  .skill-tile .tile-top {
+    display: contents;
+  }
+  .skill-tile .scope {
+    display: none;
+  }
+  .skill-tile .tile-top > svg {
+    display: none;
+  }
+  .skill-tile .applied {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    padding-inline: 3px;
+    font-size: 11px;
+    justify-self: center;
+    margin-top: 9px;
+  }
+  .skill-tile .applied svg {
+    display: none;
+  }
+  .skill-tile .badge {
+    grid-column: 1;
+    grid-row: 1 / 2;
+  }
+  .skill-tile h3 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    margin: 0;
+    font-size: 17px;
+  }
+  .skill-tile p {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0 0 11px;
+  }
+  .skill-tile .tile-bottom {
+    grid-column: 2;
+    padding-top: 10px;
+  }
+  .profile {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 21px;
+    padding: 19px;
+  }
+  .profile-main {
+    justify-content: flex-start;
+  }
+  .profile-main p {
+    margin-top: 4px;
+  }
+  .stats button {
+    flex: 1;
+  }
+  .topic-row {
+    padding: 18px 17px 11px;
+  }
+  .open-topic {
+    gap: 10px;
+  }
+  .topic-status {
+    gap: 9px;
+  }
+  .topic-status span + span:before {
+    margin-right: 4px;
+  }
+  .topic-controls {
+    gap: 22px;
+  }
+  .filters {
+    gap: 6px;
+  }
+  .filters button {
+    font-size: 13px;
+    padding-inline: 11px;
+  }
+  .page-heading .primary,
+  .page-heading .secondary {
+    font-size: 13px;
+    min-height: 38px;
+    padding: 0 13px;
+  }
+  .page-heading h1 {
+    font-size: 28px;
+  }
+}
+@media (max-height: 710px) {
+  .top {
+    min-height: 56px;
+    padding-block: 10px;
+  }
+  .welcome {
+    padding-block: 6px 26px;
+  }
+  .welcome h1 {
+    font-size: clamp(27px, 7.6vw, 35px);
+  }
+  .hero-illustration {
+    width: clamp(126px, 25dvh, 185px);
+    margin-bottom: 11px;
+  }
+  .welcome-lead {
+    margin-top: 8px;
+  }
+  .compose {
+    margin-top: 17px;
+    padding-top: 14px;
+    padding-bottom: 11px;
+  }
+  .compose textarea {
+    height: 57px;
+  }
+  .suggestions {
+    margin-top: 17px;
+  }
+  .suggest-head {
+    margin-bottom: 8px;
+  }
+  .bottom-nav button {
+    min-height: 43px;
+  }
+  .learn {
+    padding-top: 4px;
+  }
+  .focus-note {
+    margin-bottom: 7px;
+  }
+  .lesson-card {
+    min-height: clamp(330px, 61dvh, 420px);
+    padding-top: 15px;
+  }
+  .lesson-content {
+    margin: 3px 0 15px;
+  }
+  .lesson-content .sketch {
+    height: clamp(54px, 11.4dvh, 78px);
+    margin-bottom: 12px;
+  }
+  .lesson-content h2 {
+    font-size: 18px;
+  }
+  .lesson-main {
+    margin-top: 10px;
+  }
+  .lesson-content p {
+    margin-top: 8px;
+    font-size: 16px;
+  }
+  .deepen {
+    margin-bottom: 16px;
+  }
+  .deep-btn {
+    min-height: 42px;
+    font-size: 15px;
+  }
+  .feedback {
+    padding: 7px 0;
+  }
+  .advance {
+    margin-top: 10px;
+  }
+}
+@media (max-width: 375px) {
+  .top {
+    padding-inline: 16px;
+  }
+  .welcome,
+  .content-page {
+    padding-inline: 16px;
+  }
+  .welcome-lead {
+    font-size: 13px;
+  }
+  .picks .chip {
+    padding: 6px 11px;
+    min-height: 37px;
+  }
+  .picks {
+    gap: 7px;
+  }
+  .lesson-card {
+    padding-inline: 12px;
+  }
+  .filters button {
+    padding-inline: 8px;
+  }
+  .modal-head,
+  .modal-body,
+  .modal-foot {
+    padding-inline: 16px;
+  }
+  .modal-foot .primary,
+  .modal-foot .secondary {
+    padding-inline: 11px;
+  }
+}
+@media (max-height: 600px) {
+  .page-learn .top {
+    min-height: 42px;
+    padding-block: 6px;
+  }
+  .page-learn .brand img {
+    width: 28px;
+    height: 28px;
+  }
+  .page-learn .brand {
+    font-size: 17px;
+  }
+  .lesson-content .sketch {
+    display: none;
+  }
+  .lesson-content {
+    margin: 10px 0 11px;
+  }
+  .lesson-content .lesson-main {
+    font-size: 22px;
+  }
+  .lesson-content p {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+  .learn {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom));
+  }
+  .advance {
+    min-height: 30px;
+  }
+  .bottom-nav {
+    bottom: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+@media (max-width: 350px) and (max-height: 650px) {
+  .onboard .top {
+    padding-block: 7px;
+    min-height: 49px;
+  }
+  .hero-illustration {
+    width: 119px;
+    margin-bottom: 7px;
+  }
+  .picks .chip,
+  .level-picks .chip {
+    font-size: 12px;
+    padding: 6px 9px;
+    min-height: 33px;
+  }
+  .level-picks {
+    margin-top: 14px;
+    gap: 6px;
+  }
+  .welcome {
+    padding-bottom: 13px;
+  }
+  .welcome-lead {
+    font-size: 12px;
+    letter-spacing: -0.02em;
+  }
+  .level-picks .text-muted {
+    font-size: 12px;
+    margin-top: 0;
+  }
+}
+.welcome.follow-up {
+  padding-bottom: calc(114px + env(safe-area-inset-bottom));
+}
+.welcome.follow-up .hero-illustration {
+  max-width: 210px;
+}
+@media (max-height: 650px) {
+  .welcome.follow-up .hero-illustration {
+    max-width: 110px;
+  }
+}
+
+@media (max-width: 480px) and (max-height: 760px), (max-height: 680px) {
+  .dense .sketch {
+    height: 54px;
+    margin-bottom: 9px;
+  }
+  .dense .lesson-content h2 {
+    font-size: 17px;
+  }
+  .dense .lesson-main {
+    font-size: 21px;
+    margin-top: 8px;
+  }
+  .dense .lesson-content p {
+    font-size: 15px;
+    line-height: 1.43;
+    margin-top: 9px;
+  }
+  .dense .deepen {
+    margin-bottom: 12px;
+  }
+}
+@media (max-width: 350px) and (max-height: 600px) {
+  .dense .lesson-content h2 {
+    font-size: 16px;
+  }
+  .dense .lesson-main {
+    font-size: 18px;
+  }
+  .dense .lesson-content p {
+    font-size: 14px;
+  }
+  .dense .lesson-content {
+    margin: 7px 0 11px;
+  }
+  .dense .deepen {
+    margin: 2px 0 10px;
+  }
+  .dense .feedback {
+    padding: 3px 0;
+  }
+}
+@media (max-height: 490px) and (orientation: landscape) {
+  .page-learn .top {
+    display: none;
+  }
+  .page-learn .bottom-nav {
+    width: 112px;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
+    transform: none;
+    flex-direction: column;
+    padding: 12px 8px;
+    border-radius: 0;
+  }
+  .page-learn .bottom-nav button {
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    font-size: 12px;
+  }
+  .learn {
+    padding: 8px 125px 4px 15px;
+  }
+  .lesson-card {
+    min-height: 0;
+    padding-top: 9px;
+    border-radius: 20px;
+  }
+  .lesson-content {
+    margin: 4px auto 9px;
+  }
+  .lesson-content .lesson-main {
+    font-size: 19px;
+    margin-top: 5px;
+  }
+  .lesson-content p {
+    font-size: 14px;
+    margin-top: 4px;
+  }
+  .lesson-card .deepen {
+    margin: 0 0 10px;
+  }
+  .lesson-card .deep-btn {
+    min-height: 36px;
+  }
+  .lesson-card .feedback {
+    padding: 3px 0;
+  }
+  .advance {
+    margin-top: 2px;
+  }
+}

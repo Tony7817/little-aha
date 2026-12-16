@@ -1,0 +1,544 @@
+[
+  {
+    "id": "football",
+    "name": "看球学英语",
+    "scope": "英语",
+    "kind": "content",
+    "about": "从开球到终场，学一句看球时用得上的英语。",
+    "method": "用足球比赛做日常口语场景，按水平选能立即说出口的真实表达。对话中扮演球迷搭档，引导用户开口。",
+    "ref": "english-skill/daily-speaking.md",
+    "source": "https://github.com/nexaforgelab/english-skill/blob/main/daily-speaking/SKILL.md",
+    "author": "nexaforgelab",
+    "sample": {
+      "title": "问比分",
+      "main": "What’s the score?",
+      "detail": "现在几比几？"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 112,
+      "success": 94,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "one-line",
+    "name": "一句话讲明白",
+    "scope": "通用",
+    "kind": "style",
+    "about": "去掉术语，用身边的小事讲透一个概念。",
+    "method": "先用一句日常语言给出直观解释，再用一个短例子对照。深入时引导学习者复述。",
+    "ref": "human-skill-tree/00-learning-how-to-learn.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/00-learning-how-to-learn/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "机会成本",
+      "main": "做了一个选择，就要放弃另一个机会。",
+      "detail": "花一小时看电影，就少一小时练琴。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 142,
+      "success": 120,
+      "task": "换场景独立解释",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "python",
+    "name": "代码小实验",
+    "scope": "计算机",
+    "kind": "content",
+    "about": "读一行代码，看看运行后会发生什么。",
+    "method": "用目标编程语言的最小可运行片段讲一个概念，给出准确运行结果。深入时引导修改一个变量并预测结果。",
+    "ref": "human-skill-tree/02-stem-tutor.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/02-stem-tutor/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "取出第一项",
+      "main": "print([3, 8, 5][0])",
+      "detail": "运行结果是 3，下标从 0 开始。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 100,
+      "success": 83,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "figure",
+    "name": "动漫人物起形",
+    "scope": "艺术",
+    "kind": "content",
+    "about": "从头部结构到身体比例，先抓大形再添细节。",
+    "method": "用角色造型场景，从动态、头身比例和大体块入手。给一个能马上落笔的观察动作，深入时补充检查方法。",
+    "ref": "grimoire-core/apply-figure-drawing-fundamentals.md",
+    "source": "https://github.com/jeffreytse/grimoire-core/blob/main/skills/art/drawing/skills/apply-figure-drawing-fundamentals/SKILL.md",
+    "author": "jeffreytse",
+    "sample": {
+      "title": "先定头身比",
+      "main": "把头的高度当作一把尺子。",
+      "detail": "想画四头身，就先竖着标出四个头的高度。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 100,
+      "success": 81,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "spanish",
+    "name": "街头西班牙语",
+    "scope": "西班牙语",
+    "kind": "content",
+    "about": "在咖啡店、车站和街边摊练旅行西语。",
+    "method": "从旅行中常见的真实情境选句。按 CEFR 由问候到礼貌请求，深入时解释动词变位和地区差异。",
+    "ref": "lang-tutor/spanish.md",
+    "source": "https://github.com/hamsamilton/lang-tutor/blob/main/skills/lang-tutor/languages/spanish.md",
+    "author": "hamsamilton",
+    "sample": {
+      "title": "餐后结账",
+      "main": "La cuenta, por favor.",
+      "detail": "麻烦买单。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 94,
+      "success": 74,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "theory",
+    "name": "听得懂的乐理",
+    "scope": "音乐",
+    "kind": "content",
+    "about": "用熟悉的乐器理解节拍、音程与和弦。",
+    "method": "以用户熟悉的乐器为例，每次解释一个术语，明确音名和音程关系。深入时给出一个听辨练习。",
+    "ref": "music-skills/music-theory-tutor.md",
+    "source": "https://github.com/Vocaler-AI/music-skills/blob/main/skills/music-theory-tutor/SKILL.md",
+    "author": "Vocaler-AI",
+    "sample": {
+      "title": "半音有多远",
+      "main": "在钢琴上，移到紧挨着的下一个键。",
+      "detail": "从 E 到 F 就是一个半音。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 106,
+      "success": 85,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "goal",
+    "name": "大目标拆小步",
+    "scope": "通用",
+    "kind": "plan",
+    "about": "每天安排三个相连的小步骤，保留你自己的节奏。",
+    "method": "把长期目标拆成三个连续的微目标，按认识、尝试、迁移安排每天的前三张。每日建议可被用户设定覆盖。",
+    "ref": "human-skill-tree/00-learning-how-to-learn.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/00-learning-how-to-learn/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "三步拆解",
+      "main": "今天先看懂一句，再练用法，最后换个场景。",
+      "detail": "建议每天 3 张，可以自行调整。"
+    },
+    "interval": 3,
+    "evidence": {
+      "sample": 99,
+      "success": 81,
+      "task": "按原计划完成目标",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 14,
+      "demo": true
+    }
+  },
+  {
+    "id": "space",
+    "name": "错开时间复习",
+    "scope": "通用",
+    "kind": "review",
+    "about": "隔一天换个情境再看，先照顾觉得难的内容。",
+    "method": "每隔一天，优先挑较难的旧知识，用另一种情境让用户重新提取要点，深入时可做回忆练习。",
+    "ref": "human-skill-tree/00-learning-how-to-learn.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/00-learning-how-to-learn/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "明天再见",
+      "main": "今天学了问比分，明天换一场球赛复习。",
+      "detail": "优先复习你觉得困难的点。"
+    },
+    "interval": 1,
+    "evidence": {
+      "sample": 109,
+      "success": 89,
+      "task": "7 天后独立回忆",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "context",
+    "name": "词汇放进句子里",
+    "scope": "英语",
+    "kind": "content",
+    "about": "在一个真实场景里理解词义和搭配。",
+    "method": "挑出常用词的一个具体用法，提供自然语境和准确中文释义。深入时比较其他搭配。",
+    "ref": "english-skill/context-vocabulary.md",
+    "source": "https://github.com/nexaforgelab/english-skill/blob/main/context-vocabulary/SKILL.md",
+    "author": "nexaforgelab",
+    "sample": {
+      "title": "catch 的日常用法",
+      "main": "I need to catch the train.",
+      "detail": "我得去赶火车。这里的 catch 是赶上。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 98,
+      "success": 73,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "japan",
+    "name": "日本旅行开口说",
+    "scope": "日语",
+    "kind": "content",
+    "about": "按旅程中的真实需要，练习自然得体的日语。",
+    "method": "按问路、交通、点餐、购物的场景组织日语，选择适合能力的礼貌形式。深入时再补充读音和语法。",
+    "ref": "lang-tutor/japanese.md",
+    "source": "https://github.com/hamsamilton/lang-tutor/blob/main/skills/lang-tutor/languages/japanese.md",
+    "author": "hamsamilton",
+    "sample": {
+      "title": "问站台",
+      "main": "何番線ですか。",
+      "detail": "是几号站台？"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 105,
+      "success": 82,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "algo",
+    "name": "算法图解思维",
+    "scope": "计算机",
+    "kind": "style",
+    "about": "用一个熟悉的物件说清数据结构和算法。",
+    "method": "从一个能在脑海里想象的生活模型开始，对照它到数据结构或算法的一个关键操作。深入时分析复杂度。",
+    "ref": "human-skill-tree/02-stem-tutor.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/02-stem-tutor/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "理解栈",
+      "main": "一摞盘子，最后放的最先拿。",
+      "detail": "这就是栈的后进先出。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 123,
+      "success": 99,
+      "task": "换场景独立解释",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "gesture",
+    "name": "动态速写",
+    "scope": "艺术",
+    "kind": "content",
+    "about": "把人物的动作压缩成一条有方向的线。",
+    "method": "观察重心、身体运动方向和节奏，先抓整体动作，再加形体与细节。",
+    "ref": "grimoire-core/apply-gestural-drawing.md",
+    "source": "https://github.com/jeffreytse/grimoire-core/blob/main/skills/art/drawing/skills/apply-gestural-drawing/SKILL.md",
+    "author": "jeffreytse",
+    "sample": {
+      "title": "找动作线",
+      "main": "一条长线先概括人物的动势。",
+      "detail": "从头顺着脊柱，画到支撑脚。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 100,
+      "success": 76,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "colour",
+    "name": "色彩观察课",
+    "scope": "艺术",
+    "kind": "content",
+    "about": "从生活中的配色理解色相、明度和对比。",
+    "method": "在常见物件上做颜色观察和小实验。一次只改变一个变量，深入时比较配色方案。",
+    "ref": "human-skill-tree/02-arts-design-tutor.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/02-arts-design-tutor/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "明度对比",
+      "main": "把画面想象成一张黑白照片。",
+      "detail": "颜色消失后，物体间的亮暗差异还在。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 85,
+      "success": 60,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "rhythm",
+    "name": "乐感训练室",
+    "scope": "音乐",
+    "kind": "content",
+    "about": "跟拍、听辨、模仿，一次练一个音乐细节。",
+    "method": "先用身体和听觉体验，再介绍乐理。结合真实音乐场景，给一个短小的拍手或哼唱示范。",
+    "ref": "human-skill-tree/02-music-arts.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/02-music-arts/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "找到强拍",
+      "main": "四拍一组，把第一拍拍得重一点。",
+      "detail": "重、轻、次重、轻，听听它的循环。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 91,
+      "success": 68,
+      "task": "换场景独立应用",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "practice",
+    "name": "每天精准练习",
+    "scope": "音乐",
+    "kind": "plan",
+    "about": "热身 → 拆解难点 → 带回乐句。",
+    "method": "围绕一个具体演奏障碍，用热身、分解、慢练、回到乐句四个环节安排内容。",
+    "ref": "grimoire-core/design-practice-routine.md",
+    "source": "https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/performance/skills/design-practice-routine/SKILL.md",
+    "author": "jeffreytse",
+    "sample": {
+      "title": "今天练衔接",
+      "main": "先热身，拆出难点，慢练，再放回旋律。",
+      "detail": "建议每天 4 张，可自行调整。"
+    },
+    "interval": 4,
+    "evidence": {
+      "sample": 110,
+      "success": 80,
+      "task": "按原计划完成目标",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 14,
+      "demo": true
+    }
+  },
+  {
+    "id": "recall",
+    "name": "词汇间隔复现",
+    "scope": "英语",
+    "kind": "review",
+    "about": "三天后重逢一个词，看看换个语境还能否读懂。",
+    "method": "三天后复习学过的词或表达，优先用新例句检查回忆。在深入对话里通过拼写、补全或翻译进行反馈。",
+    "ref": "english-skill/vocabulary-review.md",
+    "source": "https://github.com/nexaforgelab/english-skill/blob/main/vocabulary-review/SKILL.md",
+    "author": "nexaforgelab",
+    "sample": {
+      "title": "三天后再用",
+      "main": "周一认识 catch，周四在新句子里再遇见。",
+      "detail": "同一个词，换个真实场景。"
+    },
+    "interval": 3,
+    "evidence": {
+      "sample": 97,
+      "success": 72,
+      "task": "7 天后独立回忆",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "language",
+    "name": "口语情境陪练",
+    "scope": "语言",
+    "kind": "style",
+    "about": "给一句能说出口的话，再和 AI 演一遍。",
+    "method": "教学语言随目标。根据水平选用自然的场景和表达，给出母语提示。深入时进入角色扮演，针对关键错误给反馈。",
+    "ref": "lang-tutor/lang-tutor.md",
+    "source": "https://github.com/hamsamilton/lang-tutor/blob/main/skills/lang-tutor/SKILL.md",
+    "author": "hamsamilton",
+    "sample": {
+      "title": "问座位",
+      "main": "Is this seat taken?",
+      "detail": "这个座位有人吗？"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 111,
+      "success": 86,
+      "task": "换场景独立解释",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "contrast",
+    "name": "易混表达辨析",
+    "scope": "语言",
+    "kind": "style",
+    "about": "一次拆开一个容易混淆的用法。",
+    "method": "聚焦一处容易混淆之处，用正确例子示范语法或用词，在深入时通过对比帮助掌握。",
+    "ref": "human-skill-tree/01-k12-languages.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/01-k12-languages/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "借进来用 borrow",
+      "main": "Can I borrow your pen?",
+      "detail": "向别人借来用，主语是借入的人。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 99,
+      "success": 70,
+      "task": "换场景独立解释",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "feynman",
+    "name": "讲给朋友听",
+    "scope": "通用",
+    "kind": "style",
+    "about": "像给朋友解释一样，把抽象知识变成生活小事。",
+    "method": "把概念翻译成一个来自身边的比喻，指出比喻与概念的关系，深入时请对方尝试复述。",
+    "ref": "human-skill-tree/00-learning-how-to-learn.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/00-learning-how-to-learn/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "什么是缓存",
+      "main": "把常用的书放到手边。",
+      "detail": "下次要读时，就不用再跑一趟书架。"
+    },
+    "interval": 0,
+    "evidence": {
+      "sample": 116,
+      "success": 91,
+      "task": "换场景独立解释",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "week",
+    "name": "每周重温",
+    "scope": "通用",
+    "kind": "review",
+    "about": "一周后挑一个需要巩固的旧知识，换个场景再学。",
+    "method": "一周后用一个新的情境提取旧知识，解释保留在深入对话。",
+    "ref": "human-skill-tree/00-learning-how-to-learn.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/00-learning-how-to-learn/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "七天后重温",
+      "main": "下周再看一次本周较难的知识点。",
+      "detail": "换个场景，检查还能否想起来。"
+    },
+    "interval": 7,
+    "evidence": {
+      "sample": 104,
+      "success": 77,
+      "task": "7 天后独立回忆",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 7,
+      "demo": true
+    }
+  },
+  {
+    "id": "pair",
+    "name": "每天一对例子",
+    "scope": "通用",
+    "kind": "plan",
+    "about": "今天先看一个原理，再看一个应用。",
+    "method": "每天用两张卡片讲清一对紧密关联的知识点，第一张学习原理，第二张观察它的一个新应用。",
+    "ref": "human-skill-tree/00-learning-how-to-learn.md",
+    "source": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/00-learning-how-to-learn/SKILL.md",
+    "author": "24kchengYe",
+    "sample": {
+      "title": "一天两张",
+      "main": "先理解原理，再看它解决了什么问题。",
+      "detail": "每天建议 2 张，达到后可继续。"
+    },
+    "interval": 2,
+    "evidence": {
+      "sample": 112,
+      "success": 76,
+      "task": "按原计划完成目标",
+      "cohort": "初学者 · 每天 5 分钟",
+      "days": 14,
+      "demo": true
+    }
+  },
+  {
+    "id": "photo",
+    "name": "相机随手练",
+    "scope": "摄影",
+    "kind": "content",
+    "about": "每次只改一个参数，观察画面变化。",
+    "method": "从眼前的光线和构图入手，提供可对照的小实验，避免依赖器材。",
+    "ref": "",
+    "source": "",
+    "author": "每天学亿点",
+    "sample": {
+      "title": "观察光线",
+      "main": "让窗户从侧面照亮物体。",
+      "detail": "试着和正面光下的照片比较。"
+    },
+    "interval": 0
+  }
+]

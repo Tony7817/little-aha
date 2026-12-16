@@ -1,0 +1,82 @@
+{
+  "human-skill-tree/LICENSE": {
+    "url": "https://github.com/24kchengYe/human-skill-tree/blob/master/LICENSE",
+    "blob": "d6074f5d16dee02e37fc405591d6f4a2cb46c467"
+  },
+  "human-skill-tree/02-music-arts.md": {
+    "url": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/02-music-arts/SKILL.md",
+    "blob": "a832ee47eeb8280a9cb4eba79d2a2c4243c9b201"
+  },
+  "human-skill-tree/02-arts-design-tutor.md": {
+    "url": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/02-arts-design-tutor/SKILL.md",
+    "blob": "06722cf1e57899ee974aa78d9543ea76c3841073"
+  },
+  "human-skill-tree/01-k12-languages.md": {
+    "url": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/01-k12-languages/SKILL.md",
+    "blob": "b73822f11e4941c6231c1f19c17d9318a4836158"
+  },
+  "human-skill-tree/00-learning-how-to-learn.md": {
+    "url": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/00-learning-how-to-learn/SKILL.md",
+    "blob": "6dad44113972ab120aa1867030295394f3e1b7f6"
+  },
+  "human-skill-tree/02-stem-tutor.md": {
+    "url": "https://github.com/24kchengYe/human-skill-tree/blob/master/skills/02-stem-tutor/SKILL.md",
+    "blob": "dbbf4ba39a4c600eaa58f9ec3cae62846541a359"
+  },
+  "grimoire-core/LICENSE": {
+    "url": "https://github.com/jeffreytse/grimoire-core/blob/main/LICENSE",
+    "blob": "b5dc9c433b8b72768588a7d654e98c218ad0cea9"
+  },
+  "grimoire-core/apply-figure-drawing-fundamentals.md": {
+    "url": "https://github.com/jeffreytse/grimoire-core/blob/main/skills/art/drawing/skills/apply-figure-drawing-fundamentals/SKILL.md",
+    "blob": "d66d39935fce1c429a74644d93c819a3d4236e4b"
+  },
+  "grimoire-core/apply-gestural-drawing.md": {
+    "url": "https://github.com/jeffreytse/grimoire-core/blob/main/skills/art/drawing/skills/apply-gestural-drawing/SKILL.md",
+    "blob": "e01a1e4b38df79dfa2c53fa48b55ba6b85a0fa47"
+  },
+  "grimoire-core/design-practice-routine.md": {
+    "url": "https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/performance/skills/design-practice-routine/SKILL.md",
+    "blob": "9b099800ce8f8da7fe441c7cacc70eb199474017"
+  },
+  "music-skills/LICENSE": {
+    "url": "https://github.com/Vocaler-AI/music-skills/blob/main/LICENSE",
+    "blob": "c14aaa68816121802d826a56691d54e63f038fe6"
+  },
+  "music-skills/music-theory-tutor.md": {
+    "url": "https://github.com/Vocaler-AI/music-skills/blob/main/skills/music-theory-tutor/SKILL.md",
+    "blob": "cabed9e883bc78d90008fb19ff6bd524c2efeadf"
+  },
+  "english-skill/LICENSE": {
+    "url": "https://github.com/nexaforgelab/english-skill/blob/main/LICENSE",
+    "blob": "c86dfddb420030be66fa70af65c44a5d5ad16060"
+  },
+  "english-skill/daily-speaking.md": {
+    "url": "https://github.com/nexaforgelab/english-skill/blob/main/daily-speaking/SKILL.md",
+    "blob": "b266317a9d92080f9b04d5c940ddfdd2daa351d4"
+  },
+  "english-skill/context-vocabulary.md": {
+    "url": "https://github.com/nexaforgelab/english-skill/blob/main/context-vocabulary/SKILL.md",
+    "blob": "1db2bf885e90f0aebd51ce5d15ea9daf1a7b0ba2"
+  },
+  "english-skill/vocabulary-review.md": {
+    "url": "https://github.com/nexaforgelab/english-skill/blob/main/vocabulary-review/SKILL.md",
+    "blob": "eff61ee798c81298b2bdea0eebbe47ae30e53a5f"
+  },
+  "lang-tutor/LICENSE": {
+    "url": "https://github.com/hamsamilton/lang-tutor/blob/main/LICENSE",
+    "blob": "3e36d9637d11a893a0cae64f2bd9a330ab5bf2e7"
+  },
+  "lang-tutor/lang-tutor.md": {
+    "url": "https://github.com/hamsamilton/lang-tutor/blob/main/skills/lang-tutor/SKILL.md",
+    "blob": "711e9669c72c886cc3eafcd9a5ca8f090d4b3774"
+  },
+  "lang-tutor/spanish.md": {
+    "url": "https://github.com/hamsamilton/lang-tutor/blob/main/skills/lang-tutor/languages/spanish.md",
+    "blob": "180274bb08e44f6e9784bd499f530f9164764c74"
+  },
+  "lang-tutor/japanese.md": {
+    "url": "https://github.com/hamsamilton/lang-tutor/blob/main/skills/lang-tutor/languages/japanese.md",
+    "blob": "3b787bad5d4fe4f83f0d530eb383f27525fa5687"
+  }
+}
